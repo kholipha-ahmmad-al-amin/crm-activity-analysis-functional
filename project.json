@@ -1,0 +1,7 @@
+{
+  "name": "crm-activity-analysis-functional",
+  "title": "CRM Activity Analysis Functional",
+  "description": "Summarizes contact activity by owner and status.",
+  "kind": "python",
+  "index": 78
+}
